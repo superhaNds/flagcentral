@@ -7,7 +7,7 @@ param name string = 'flagcentral'
   'westeurope'
   'westus2'
 ])
-param location string = 'westeurope'
+param location string = 'eastus2'
 
 resource site 'Microsoft.Web/staticSites@2024-04-01' = {
   name: name

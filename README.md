@@ -8,29 +8,10 @@ A catalogue of country and territory flags that you can explore by their charact
 
 ## Run it
 
-You need Node 22.18 or later.
-
 ```
 npm install
 npm run dev
 ```
-
-Other commands: `npm test`, `npm run lint` (checks code style), `npm run format` (fixes it), `npm run validate` (checks the flag data) and `npm run build` (type checks, then compiles to `dist/`).
-
-Built with React, Vite, TypeScript and Tailwind CSS.
-
-## Deploy it
-
-Every push to `main` runs the checks and the build. If they pass, `.github/workflows/deploy.yml` creates or updates the Azure Static Web App described in `infra/main.bicep` (Free plan) and uploads the site. Pull requests only run the checks.
-
-Connect Azure once, after the repository is on GitHub. You need the [Azure CLI](https://learn.microsoft.com/cli/azure/install-azure-cli).
-
-```
-az login
-powershell -ExecutionPolicy Bypass -File infra\setup-azure.ps1 -Repository YOUR-USERNAME/flagcentral
-```
-
-Then add the four variables it prints to the repository, and run the workflow from the Actions tab. The site's address appears in the run's summary.
 
 ## Data
 

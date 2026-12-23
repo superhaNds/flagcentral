@@ -15,13 +15,23 @@ param(
     [ValidatePattern('^[\w.-]+/[\w.-]+$')]
     [string] $Repository,
 
-    [string] $ResourceGroup = 'rg-flagcentral',
-
-    [string] $Location = 'westeurope'
+    [string] $ResourceGroup = 'rg-flagcentral'
 )
 
 $ErrorActionPreference = 'Stop'
 $identityName = 'id-flagcentral-github'
+$regions = 'eastus2', 'centralus', 'westus2', 'eastasia'
+
+# Azure closes some regions to new customers, so ask before creating anything.
+function Test-Region([string] $Region) {
+    $ErrorActionPreference = 'Continue'
+    az deployment group validate `
+        --resource-group $ResourceGroup `
+        --template-file "$PSScriptRoot/main.bicep" `
+        --parameters location=$Region `
+        --output none 2>$null
+    return $LASTEXITCODE -eq 0
+}
 
 function Assert-Success([string] $Step) {
     if ($LASTEXITCODE -ne 0) {
@@ -56,11 +66,30 @@ foreach ($namespace in 'Microsoft.Web', 'Microsoft.ManagedIdentity') {
     Assert-Success "Registering $namespace"
 }
 
-Write-Host 'Creating the resource group and the identity.'
-az group create --name $ResourceGroup --location $Location --output none
-Assert-Success 'Creating the resource group'
+Write-Host 'Creating the resource group.'
+$groupExists = az group exists --name $ResourceGroup
+Assert-Success 'Looking for the resource group'
+if ($groupExists -ne 'true') {
+    az group create --name $ResourceGroup --location $regions[0] --output none
+    Assert-Success 'Creating the resource group'
+}
 
-az identity create --name $identityName --resource-group $ResourceGroup --location $Location --output none
+Write-Host 'Looking for a region that accepts the app.'
+$location = $null
+foreach ($region in $regions) {
+    if (Test-Region $region) {
+        $location = $region
+        break
+    }
+    Write-Host "  $region did not accept it."
+}
+if (-not $location) {
+    throw "No region accepted the app. To see why, run: az deployment group validate --resource-group $ResourceGroup --template-file infra/main.bicep"
+}
+Write-Host "Using $location."
+
+Write-Host 'Creating the identity.'
+az identity create --name $identityName --resource-group $ResourceGroup --location $location --output none
 Assert-Success 'Creating the identity'
 $clientId = az identity show --name $identityName --resource-group $ResourceGroup --query clientId --output tsv
 Assert-Success 'Reading the identity'
@@ -91,10 +120,11 @@ $variables = [ordered]@{
     AZURE_TENANT_ID       = $tenantId
     AZURE_SUBSCRIPTION_ID = $subscriptionId
     AZURE_RESOURCE_GROUP  = $ResourceGroup
+    AZURE_LOCATION        = $location
 }
 
 Write-Host ''
-Write-Host 'Azure is ready. Add these four repository variables here:'
+Write-Host 'Azure is ready. Add these five repository variables here:'
 Write-Host "https://github.com/$Repository/settings/variables/actions"
 Write-Host ''
 foreach ($entry in $variables.GetEnumerator()) {
