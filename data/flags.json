@@ -1,0 +1,6846 @@
+[
+  {
+    "code": "ad",
+    "name": "Andorra",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "7:10",
+    "layout": [
+      "vertical-stripes"
+    ],
+    "stripes": {
+      "direction": "vertical",
+      "count": 3
+    },
+    "colours": [
+      "blue",
+      "yellow",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "cow",
+        "count": 2,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "inscription",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      }
+    ]
+  },
+  {
+    "code": "ae",
+    "name": "United Arab Emirates",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "horizontal-stripes",
+      "hoist-band"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "green",
+      "white",
+      "black",
+      "red"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "af",
+    "name": "Afghanistan",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "vertical-stripes"
+    ],
+    "stripes": {
+      "direction": "vertical",
+      "count": 3
+    },
+    "colours": [
+      "black",
+      "red",
+      "green",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "building",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "wreath",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "flag",
+        "count": 2,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "inscription",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      }
+    ],
+    "note": "Shows the tricolour of the Islamic Republic (2004 to 2021). The Taliban government uses a white flag with an inscription."
+  },
+  {
+    "code": "ag",
+    "name": "Antigua and Barbuda",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "triangle"
+    ],
+    "stripes": null,
+    "colours": [
+      "red",
+      "black",
+      "blue",
+      "white",
+      "yellow"
+    ],
+    "emblems": [
+      {
+        "id": "sun",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "ai",
+    "name": "Anguilla",
+    "kind": "territory",
+    "territoryOf": "gb",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "solid-field",
+      "canton"
+    ],
+    "stripes": null,
+    "colours": [
+      "blue",
+      "white",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "union-jack",
+        "count": 1
+      },
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "dolphin",
+        "count": 3,
+        "partOf": "coat-of-arms"
+      }
+    ]
+  },
+  {
+    "code": "al",
+    "name": "Albania",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "5:7",
+    "layout": [
+      "solid-field"
+    ],
+    "stripes": null,
+    "colours": [
+      "red",
+      "black"
+    ],
+    "emblems": [
+      {
+        "id": "eagle",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "am",
+    "name": "Armenia",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "red",
+      "blue",
+      "orange"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "ao",
+    "name": "Angola",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 2
+    },
+    "colours": [
+      "red",
+      "black",
+      "yellow"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 1
+      },
+      {
+        "id": "gear",
+        "count": 1
+      },
+      {
+        "id": "sword",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "aq",
+    "name": "Antarctica",
+    "kind": "other",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "solid-field"
+    ],
+    "stripes": null,
+    "colours": [
+      "blue",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "map",
+        "count": 1
+      }
+    ],
+    "note": "Antarctica has no official flag. This is a widely used proposal."
+  },
+  {
+    "code": "ar",
+    "name": "Argentina",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "5:8",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "blue",
+      "white",
+      "yellow"
+    ],
+    "emblems": [
+      {
+        "id": "sun",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "as",
+    "name": "American Samoa",
+    "kind": "territory",
+    "territoryOf": "us",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "triangle"
+    ],
+    "stripes": null,
+    "colours": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "eagle",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "at",
+    "name": "Austria",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "red",
+      "white"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "au",
+    "name": "Australia",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "solid-field",
+      "canton"
+    ],
+    "stripes": null,
+    "colours": [
+      "blue",
+      "white",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "union-jack",
+        "count": 1
+      },
+      {
+        "id": "star",
+        "count": 6
+      }
+    ]
+  },
+  {
+    "code": "aw",
+    "name": "Aruba",
+    "kind": "territory",
+    "territoryOf": "nl",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 5
+    },
+    "colours": [
+      "blue",
+      "yellow",
+      "red",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "ax",
+    "name": "Åland Islands",
+    "kind": "territory",
+    "territoryOf": "fi",
+    "shape": "rectangle",
+    "proportions": "17:26",
+    "layout": [
+      "cross",
+      "nordic-cross"
+    ],
+    "stripes": null,
+    "colours": [
+      "blue",
+      "yellow",
+      "red"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "az",
+    "name": "Azerbaijan",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "blue",
+      "red",
+      "green",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "crescent",
+        "count": 1
+      },
+      {
+        "id": "star",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "ba",
+    "name": "Bosnia and Herzegovina",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "triangle"
+    ],
+    "stripes": null,
+    "colours": [
+      "blue",
+      "yellow",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 9
+      }
+    ]
+  },
+  {
+    "code": "bb",
+    "name": "Barbados",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "vertical-stripes"
+    ],
+    "stripes": {
+      "direction": "vertical",
+      "count": 3
+    },
+    "colours": [
+      "blue",
+      "yellow",
+      "black"
+    ],
+    "emblems": [
+      {
+        "id": "trident",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "bd",
+    "name": "Bangladesh",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "3:5",
+    "layout": [
+      "solid-field"
+    ],
+    "stripes": null,
+    "colours": [
+      "green",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "disc",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "be",
+    "name": "Belgium",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "13:15",
+    "layout": [
+      "vertical-stripes"
+    ],
+    "stripes": {
+      "direction": "vertical",
+      "count": 3
+    },
+    "colours": [
+      "black",
+      "yellow",
+      "red"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "bf",
+    "name": "Burkina Faso",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 2
+    },
+    "colours": [
+      "red",
+      "green",
+      "yellow"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "bg",
+    "name": "Bulgaria",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "3:5",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "white",
+      "green",
+      "red"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "bh",
+    "name": "Bahrain",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "3:5",
+    "layout": [
+      "vertical-stripes",
+      "serrated"
+    ],
+    "stripes": {
+      "direction": "vertical",
+      "count": 2
+    },
+    "colours": [
+      "white",
+      "red"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "bi",
+    "name": "Burundi",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "3:5",
+    "layout": [
+      "saltire"
+    ],
+    "stripes": null,
+    "colours": [
+      "red",
+      "green",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "disc",
+        "count": 1
+      },
+      {
+        "id": "star",
+        "count": 3
+      }
+    ]
+  },
+  {
+    "code": "bj",
+    "name": "Benin",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes",
+      "hoist-band"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 2
+    },
+    "colours": [
+      "green",
+      "yellow",
+      "red"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "bl",
+    "name": "Saint Barthélemy",
+    "kind": "territory",
+    "territoryOf": "fr",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "vertical-stripes"
+    ],
+    "stripes": {
+      "direction": "vertical",
+      "count": 3
+    },
+    "colours": [
+      "blue",
+      "white",
+      "red"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "bm",
+    "name": "Bermuda",
+    "kind": "territory",
+    "territoryOf": "gb",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "solid-field",
+      "canton"
+    ],
+    "stripes": null,
+    "colours": [
+      "red",
+      "blue",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "union-jack",
+        "count": 1
+      },
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "lion",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "ship",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      }
+    ]
+  },
+  {
+    "code": "bn",
+    "name": "Brunei",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "diagonal"
+    ],
+    "stripes": {
+      "direction": "diagonal",
+      "count": 4
+    },
+    "colours": [
+      "yellow",
+      "white",
+      "black",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "crescent",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "hand",
+        "count": 2,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "inscription",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      }
+    ]
+  },
+  {
+    "code": "bo",
+    "name": "Bolivia",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "15:22",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "red",
+      "yellow",
+      "green"
+    ],
+    "emblems": [
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "bird",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "mountain",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "camelid",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "flag",
+        "count": 6,
+        "partOf": "coat-of-arms"
+      }
+    ]
+  },
+  {
+    "code": "bq",
+    "name": "Caribbean Netherlands",
+    "kind": "territory",
+    "territoryOf": "nl",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "red",
+      "white",
+      "blue"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "br",
+    "name": "Brazil",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "7:10",
+    "layout": [
+      "solid-field",
+      "rhombus"
+    ],
+    "stripes": null,
+    "colours": [
+      "green",
+      "yellow",
+      "blue",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "celestial-globe",
+        "count": 1
+      },
+      {
+        "id": "star",
+        "count": 27
+      },
+      {
+        "id": "inscription",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "bs",
+    "name": "Bahamas",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "horizontal-stripes",
+      "hoist-shape"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "blue",
+      "yellow",
+      "black"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "bt",
+    "name": "Bhutan",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "diagonal"
+    ],
+    "stripes": {
+      "direction": "diagonal",
+      "count": 2
+    },
+    "colours": [
+      "yellow",
+      "orange",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "dragon",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "bv",
+    "name": "Bouvet Island",
+    "kind": "territory",
+    "territoryOf": "no",
+    "shape": "rectangle",
+    "proportions": "8:11",
+    "layout": [
+      "cross",
+      "nordic-cross"
+    ],
+    "stripes": null,
+    "colours": [
+      "red",
+      "white",
+      "blue"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "bw",
+    "name": "Botswana",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 5
+    },
+    "colours": [
+      "blue",
+      "white",
+      "black"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "by",
+    "name": "Belarus",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "horizontal-stripes",
+      "hoist-band"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 2
+    },
+    "colours": [
+      "red",
+      "green",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "pattern",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "bz",
+    "name": "Belize",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "3:5",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "person",
+        "count": 2,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "tree",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "ship",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "wreath",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "inscription",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      }
+    ]
+  },
+  {
+    "code": "ca",
+    "name": "Canada",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "vertical-stripes"
+    ],
+    "stripes": {
+      "direction": "vertical",
+      "count": 3
+    },
+    "colours": [
+      "red",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "leaf",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "cc",
+    "name": "Cocos (Keeling) Islands",
+    "kind": "territory",
+    "territoryOf": "au",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "solid-field"
+    ],
+    "stripes": null,
+    "colours": [
+      "green",
+      "yellow"
+    ],
+    "emblems": [
+      {
+        "id": "disc",
+        "count": 1
+      },
+      {
+        "id": "palm-tree",
+        "count": 1
+      },
+      {
+        "id": "crescent",
+        "count": 1
+      },
+      {
+        "id": "star",
+        "count": 5
+      }
+    ]
+  },
+  {
+    "code": "cd",
+    "name": "DR Congo",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "3:4",
+    "layout": [
+      "diagonal"
+    ],
+    "stripes": {
+      "direction": "diagonal",
+      "count": 5
+    },
+    "colours": [
+      "blue",
+      "yellow",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "cf",
+    "name": "Central African Republic",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes",
+      "vertical-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 4
+    },
+    "colours": [
+      "blue",
+      "white",
+      "green",
+      "yellow",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "cg",
+    "name": "Republic of the Congo",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "diagonal"
+    ],
+    "stripes": {
+      "direction": "diagonal",
+      "count": 3
+    },
+    "colours": [
+      "green",
+      "yellow",
+      "red"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "ch",
+    "name": "Switzerland",
+    "kind": "country",
+    "shape": "square",
+    "proportions": "1:1",
+    "layout": [
+      "solid-field"
+    ],
+    "stripes": null,
+    "colours": [
+      "red",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "cross",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "ci",
+    "name": "Côte d'Ivoire",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "vertical-stripes"
+    ],
+    "stripes": {
+      "direction": "vertical",
+      "count": 3
+    },
+    "colours": [
+      "orange",
+      "white",
+      "green"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "ck",
+    "name": "Cook Islands",
+    "kind": "territory",
+    "territoryOf": "nz",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "solid-field",
+      "canton"
+    ],
+    "stripes": null,
+    "colours": [
+      "blue",
+      "white",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "union-jack",
+        "count": 1
+      },
+      {
+        "id": "star",
+        "count": 15
+      }
+    ]
+  },
+  {
+    "code": "cl",
+    "name": "Chile",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes",
+      "canton"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 2
+    },
+    "colours": [
+      "white",
+      "red",
+      "blue"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "cm",
+    "name": "Cameroon",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "vertical-stripes"
+    ],
+    "stripes": {
+      "direction": "vertical",
+      "count": 3
+    },
+    "colours": [
+      "green",
+      "red",
+      "yellow"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "cn",
+    "name": "China",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "solid-field"
+    ],
+    "stripes": null,
+    "colours": [
+      "red",
+      "yellow"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 5
+      }
+    ]
+  },
+  {
+    "code": "co",
+    "name": "Colombia",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "cr",
+    "name": "Costa Rica",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "3:5",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 5
+    },
+    "colours": [
+      "blue",
+      "white",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "mountain",
+        "count": 3,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "ship",
+        "count": 2,
+        "partOf": "coat-of-arms"
+      }
+    ]
+  },
+  {
+    "code": "cu",
+    "name": "Cuba",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "horizontal-stripes",
+      "hoist-shape"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 5
+    },
+    "colours": [
+      "blue",
+      "white",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "cv",
+    "name": "Cabo Verde",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "10:17",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 5
+    },
+    "colours": [
+      "blue",
+      "white",
+      "red",
+      "yellow"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 10
+      }
+    ]
+  },
+  {
+    "code": "cw",
+    "name": "Curaçao",
+    "kind": "territory",
+    "territoryOf": "nl",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "blue",
+      "yellow",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "code": "cx",
+    "name": "Christmas Island",
+    "kind": "territory",
+    "territoryOf": "au",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "diagonal"
+    ],
+    "stripes": {
+      "direction": "diagonal",
+      "count": 2
+    },
+    "colours": [
+      "blue",
+      "green",
+      "yellow",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 5
+      },
+      {
+        "id": "disc",
+        "count": 1
+      },
+      {
+        "id": "map",
+        "count": 1
+      },
+      {
+        "id": "bird",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "cy",
+    "name": "Cyprus",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "solid-field"
+    ],
+    "stripes": null,
+    "colours": [
+      "white",
+      "orange",
+      "green"
+    ],
+    "emblems": [
+      {
+        "id": "map",
+        "count": 1
+      },
+      {
+        "id": "wreath",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "cz",
+    "name": "Czechia",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes",
+      "hoist-shape"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 2
+    },
+    "colours": [
+      "white",
+      "red",
+      "blue"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "de",
+    "name": "Germany",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "3:5",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "black",
+      "red",
+      "yellow"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "dj",
+    "name": "Djibouti",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes",
+      "hoist-shape"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 2
+    },
+    "colours": [
+      "blue",
+      "green",
+      "white",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "dk",
+    "name": "Denmark",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "28:37",
+    "layout": [
+      "cross",
+      "nordic-cross"
+    ],
+    "stripes": null,
+    "colours": [
+      "red",
+      "white"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "dm",
+    "name": "Dominica",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "cross"
+    ],
+    "stripes": null,
+    "colours": [
+      "green",
+      "yellow",
+      "black",
+      "white",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "disc",
+        "count": 1
+      },
+      {
+        "id": "bird",
+        "count": 1
+      },
+      {
+        "id": "star",
+        "count": 10
+      }
+    ]
+  },
+  {
+    "code": "do",
+    "name": "Dominican Republic",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "cross",
+      "quartered"
+    ],
+    "stripes": null,
+    "colours": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "cross",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "book",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "flag",
+        "count": 6,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "wreath",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "inscription",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      }
+    ]
+  },
+  {
+    "code": "dz",
+    "name": "Algeria",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "vertical-stripes"
+    ],
+    "stripes": {
+      "direction": "vertical",
+      "count": 2
+    },
+    "colours": [
+      "green",
+      "white",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "crescent",
+        "count": 1
+      },
+      {
+        "id": "star",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "ec",
+    "name": "Ecuador",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "bird",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "mountain",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "ship",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "sun",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "flag",
+        "count": 4,
+        "partOf": "coat-of-arms"
+      }
+    ]
+  },
+  {
+    "code": "ee",
+    "name": "Estonia",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "7:11",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "blue",
+      "black",
+      "white"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "eg",
+    "name": "Egypt",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "red",
+      "white",
+      "black",
+      "yellow"
+    ],
+    "emblems": [
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "eagle",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "inscription",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      }
+    ]
+  },
+  {
+    "code": "eh",
+    "name": "Western Sahara",
+    "kind": "other",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "horizontal-stripes",
+      "hoist-shape"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "black",
+      "white",
+      "green",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "crescent",
+        "count": 1
+      },
+      {
+        "id": "star",
+        "count": 1
+      }
+    ],
+    "note": "A disputed territory. This is the flag of the Sahrawi Arab Democratic Republic."
+  },
+  {
+    "code": "er",
+    "name": "Eritrea",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "horizontal-stripes",
+      "hoist-shape"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 2
+    },
+    "colours": [
+      "red",
+      "green",
+      "blue",
+      "yellow"
+    ],
+    "emblems": [
+      {
+        "id": "wreath",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "es",
+    "name": "Spain",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "red",
+      "yellow"
+    ],
+    "emblems": [
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "crown",
+        "count": 3,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "lion",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "building",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "inscription",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      }
+    ]
+  },
+  {
+    "code": "et",
+    "name": "Ethiopia",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "green",
+      "yellow",
+      "red",
+      "blue"
+    ],
+    "emblems": [
+      {
+        "id": "disc",
+        "count": 1
+      },
+      {
+        "id": "star",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "fi",
+    "name": "Finland",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "11:18",
+    "layout": [
+      "cross",
+      "nordic-cross"
+    ],
+    "stripes": null,
+    "colours": [
+      "white",
+      "blue"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "fj",
+    "name": "Fiji",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "solid-field",
+      "canton"
+    ],
+    "stripes": null,
+    "colours": [
+      "blue",
+      "white",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "union-jack",
+        "count": 1
+      },
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "lion",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "palm-tree",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "bird",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "cross",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      }
+    ]
+  },
+  {
+    "code": "fk",
+    "name": "Falkland Islands",
+    "kind": "territory",
+    "territoryOf": "gb",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "solid-field",
+      "canton"
+    ],
+    "stripes": null,
+    "colours": [
+      "blue",
+      "white",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "union-jack",
+        "count": 1
+      },
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "sheep",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "ship",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "inscription",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      }
+    ]
+  },
+  {
+    "code": "fm",
+    "name": "Micronesia",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "10:19",
+    "layout": [
+      "solid-field"
+    ],
+    "stripes": null,
+    "colours": [
+      "blue",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "code": "fo",
+    "name": "Faroe Islands",
+    "kind": "territory",
+    "territoryOf": "dk",
+    "shape": "rectangle",
+    "proportions": "8:11",
+    "layout": [
+      "cross",
+      "nordic-cross"
+    ],
+    "stripes": null,
+    "colours": [
+      "white",
+      "blue",
+      "red"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "fr",
+    "name": "France",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "vertical-stripes"
+    ],
+    "stripes": {
+      "direction": "vertical",
+      "count": 3
+    },
+    "colours": [
+      "blue",
+      "white",
+      "red"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "ga",
+    "name": "Gabon",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "3:4",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "green",
+      "yellow",
+      "blue"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "gb",
+    "name": "United Kingdom",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "cross",
+      "saltire"
+    ],
+    "stripes": null,
+    "colours": [
+      "blue",
+      "white",
+      "red"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "gd",
+    "name": "Grenada",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "3:5",
+    "layout": [
+      "border",
+      "diagonal"
+    ],
+    "stripes": null,
+    "colours": [
+      "red",
+      "yellow",
+      "green"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 7
+      },
+      {
+        "id": "disc",
+        "count": 1
+      },
+      {
+        "id": "fruit",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "ge",
+    "name": "Georgia",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "cross"
+    ],
+    "stripes": null,
+    "colours": [
+      "white",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "cross",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "code": "gf",
+    "name": "French Guiana",
+    "kind": "territory",
+    "territoryOf": "fr",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "vertical-stripes"
+    ],
+    "stripes": {
+      "direction": "vertical",
+      "count": 3
+    },
+    "colours": [
+      "blue",
+      "white",
+      "red"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "gg",
+    "name": "Guernsey",
+    "kind": "territory",
+    "territoryOf": "gb",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "cross"
+    ],
+    "stripes": null,
+    "colours": [
+      "white",
+      "red",
+      "yellow"
+    ],
+    "emblems": [
+      {
+        "id": "cross",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "gh",
+    "name": "Ghana",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "red",
+      "yellow",
+      "green",
+      "black"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "gi",
+    "name": "Gibraltar",
+    "kind": "territory",
+    "territoryOf": "gb",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 2
+    },
+    "colours": [
+      "white",
+      "red",
+      "yellow"
+    ],
+    "emblems": [
+      {
+        "id": "building",
+        "count": 1
+      },
+      {
+        "id": "key",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "gl",
+    "name": "Greenland",
+    "kind": "territory",
+    "territoryOf": "dk",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 2
+    },
+    "colours": [
+      "white",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "disc",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "gm",
+    "name": "Gambia",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 5
+    },
+    "colours": [
+      "red",
+      "white",
+      "blue",
+      "green"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "gn",
+    "name": "Guinea",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "vertical-stripes"
+    ],
+    "stripes": {
+      "direction": "vertical",
+      "count": 3
+    },
+    "colours": [
+      "red",
+      "yellow",
+      "green"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "gp",
+    "name": "Guadeloupe",
+    "kind": "territory",
+    "territoryOf": "fr",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "vertical-stripes"
+    ],
+    "stripes": {
+      "direction": "vertical",
+      "count": 3
+    },
+    "colours": [
+      "blue",
+      "white",
+      "red"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "gq",
+    "name": "Equatorial Guinea",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes",
+      "hoist-shape"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "green",
+      "white",
+      "red",
+      "blue"
+    ],
+    "emblems": [
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "tree",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "star",
+        "count": 6,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "inscription",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      }
+    ]
+  },
+  {
+    "code": "gr",
+    "name": "Greece",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes",
+      "canton"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 9
+    },
+    "colours": [
+      "blue",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "cross",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "gs",
+    "name": "South Georgia and the South Sandwich Islands",
+    "kind": "territory",
+    "territoryOf": "gb",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "solid-field",
+      "canton"
+    ],
+    "stripes": null,
+    "colours": [
+      "blue",
+      "white",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "union-jack",
+        "count": 1
+      },
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "lion",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "star",
+        "count": 2,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "deer",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "seal",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "penguin",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "inscription",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      }
+    ]
+  },
+  {
+    "code": "gt",
+    "name": "Guatemala",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "5:8",
+    "layout": [
+      "vertical-stripes"
+    ],
+    "stripes": {
+      "direction": "vertical",
+      "count": 3
+    },
+    "colours": [
+      "blue",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "bird",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "wreath",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "rifle",
+        "count": 2,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "sword",
+        "count": 2,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "inscription",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      }
+    ]
+  },
+  {
+    "code": "gu",
+    "name": "Guam",
+    "kind": "territory",
+    "territoryOf": "us",
+    "shape": "rectangle",
+    "proportions": "22:41",
+    "layout": [
+      "solid-field",
+      "border"
+    ],
+    "stripes": null,
+    "colours": [
+      "blue",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "palm-tree",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "ship",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "inscription",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      }
+    ]
+  },
+  {
+    "code": "gw",
+    "name": "Guinea-Bissau",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "horizontal-stripes",
+      "hoist-band"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 2
+    },
+    "colours": [
+      "red",
+      "yellow",
+      "green",
+      "black"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "gy",
+    "name": "Guyana",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "3:5",
+    "layout": [
+      "solid-field",
+      "hoist-shape"
+    ],
+    "stripes": null,
+    "colours": [
+      "green",
+      "yellow",
+      "red",
+      "white",
+      "black"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "hk",
+    "name": "Hong Kong",
+    "kind": "territory",
+    "territoryOf": "cn",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "solid-field"
+    ],
+    "stripes": null,
+    "colours": [
+      "red",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "flower",
+        "count": 1
+      },
+      {
+        "id": "star",
+        "count": 5
+      }
+    ]
+  },
+  {
+    "code": "hm",
+    "name": "Heard Island and McDonald Islands",
+    "kind": "territory",
+    "territoryOf": "au",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "solid-field",
+      "canton"
+    ],
+    "stripes": null,
+    "colours": [
+      "blue",
+      "white",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "union-jack",
+        "count": 1
+      },
+      {
+        "id": "star",
+        "count": 6
+      }
+    ]
+  },
+  {
+    "code": "hn",
+    "name": "Honduras",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "blue",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 5
+      }
+    ]
+  },
+  {
+    "code": "hr",
+    "name": "Croatia",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "red",
+      "white",
+      "blue"
+    ],
+    "emblems": [
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "crescent",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "star",
+        "count": 2,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "lion",
+        "count": 3,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "goat",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      }
+    ]
+  },
+  {
+    "code": "ht",
+    "name": "Haiti",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "3:5",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 2
+    },
+    "colours": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "palm-tree",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "flag",
+        "count": 6,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "inscription",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      }
+    ]
+  },
+  {
+    "code": "hu",
+    "name": "Hungary",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "red",
+      "white",
+      "green"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "id",
+    "name": "Indonesia",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 2
+    },
+    "colours": [
+      "red",
+      "white"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "ie",
+    "name": "Ireland",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "vertical-stripes"
+    ],
+    "stripes": {
+      "direction": "vertical",
+      "count": 3
+    },
+    "colours": [
+      "green",
+      "white",
+      "orange"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "il",
+    "name": "Israel",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "8:11",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 5
+    },
+    "colours": [
+      "white",
+      "blue"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "im",
+    "name": "Isle of Man",
+    "kind": "territory",
+    "territoryOf": "gb",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "solid-field"
+    ],
+    "stripes": null,
+    "colours": [
+      "red",
+      "white",
+      "yellow"
+    ],
+    "emblems": [
+      {
+        "id": "triskelion",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "in",
+    "name": "India",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "orange",
+      "white",
+      "green",
+      "blue"
+    ],
+    "emblems": [
+      {
+        "id": "wheel",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "io",
+    "name": "British Indian Ocean Territory",
+    "kind": "territory",
+    "territoryOf": "gb",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "canton",
+      "wavy-lines"
+    ],
+    "stripes": null,
+    "colours": [
+      "white",
+      "blue",
+      "red",
+      "green"
+    ],
+    "emblems": [
+      {
+        "id": "union-jack",
+        "count": 1
+      },
+      {
+        "id": "palm-tree",
+        "count": 1
+      },
+      {
+        "id": "crown",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "iq",
+    "name": "Iraq",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "red",
+      "white",
+      "black",
+      "green"
+    ],
+    "emblems": [
+      {
+        "id": "inscription",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "ir",
+    "name": "Iran",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "4:7",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "green",
+      "white",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "inscription",
+        "count": 3
+      }
+    ]
+  },
+  {
+    "code": "is",
+    "name": "Iceland",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "18:25",
+    "layout": [
+      "cross",
+      "nordic-cross"
+    ],
+    "stripes": null,
+    "colours": [
+      "blue",
+      "white",
+      "red"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "it",
+    "name": "Italy",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "vertical-stripes"
+    ],
+    "stripes": {
+      "direction": "vertical",
+      "count": 3
+    },
+    "colours": [
+      "green",
+      "white",
+      "red"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "je",
+    "name": "Jersey",
+    "kind": "territory",
+    "territoryOf": "gb",
+    "shape": "rectangle",
+    "proportions": "3:5",
+    "layout": [
+      "saltire"
+    ],
+    "stripes": null,
+    "colours": [
+      "white",
+      "red",
+      "yellow"
+    ],
+    "emblems": [
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "lion",
+        "count": 3,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "crown",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      }
+    ]
+  },
+  {
+    "code": "jm",
+    "name": "Jamaica",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "saltire"
+    ],
+    "stripes": null,
+    "colours": [
+      "green",
+      "yellow",
+      "black"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "jo",
+    "name": "Jordan",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "horizontal-stripes",
+      "hoist-shape"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "black",
+      "white",
+      "green",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "jp",
+    "name": "Japan",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "solid-field"
+    ],
+    "stripes": null,
+    "colours": [
+      "white",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "disc",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "ke",
+    "name": "Kenya",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 5
+    },
+    "colours": [
+      "black",
+      "red",
+      "green",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "shield",
+        "count": 1
+      },
+      {
+        "id": "spear",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "code": "kg",
+    "name": "Kyrgyzstan",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "3:5",
+    "layout": [
+      "solid-field"
+    ],
+    "stripes": null,
+    "colours": [
+      "red",
+      "yellow"
+    ],
+    "emblems": [
+      {
+        "id": "sun",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "kh",
+    "name": "Cambodia",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "16:25",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "building",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "ki",
+    "name": "Kiribati",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "wavy-lines"
+    ],
+    "stripes": null,
+    "colours": [
+      "red",
+      "blue",
+      "white",
+      "yellow"
+    ],
+    "emblems": [
+      {
+        "id": "sun",
+        "count": 1
+      },
+      {
+        "id": "bird",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "km",
+    "name": "Comoros",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "3:5",
+    "layout": [
+      "horizontal-stripes",
+      "hoist-shape"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 4
+    },
+    "colours": [
+      "yellow",
+      "white",
+      "red",
+      "blue",
+      "green"
+    ],
+    "emblems": [
+      {
+        "id": "crescent",
+        "count": 1
+      },
+      {
+        "id": "star",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "code": "kn",
+    "name": "Saint Kitts and Nevis",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "diagonal"
+    ],
+    "stripes": {
+      "direction": "diagonal",
+      "count": 5
+    },
+    "colours": [
+      "green",
+      "yellow",
+      "black",
+      "red",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "code": "kp",
+    "name": "North Korea",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 5
+    },
+    "colours": [
+      "blue",
+      "white",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "disc",
+        "count": 1
+      },
+      {
+        "id": "star",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "kr",
+    "name": "South Korea",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "solid-field"
+    ],
+    "stripes": null,
+    "colours": [
+      "white",
+      "red",
+      "blue",
+      "black"
+    ],
+    "emblems": [
+      {
+        "id": "yin-yang",
+        "count": 1
+      },
+      {
+        "id": "trigram",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "code": "kw",
+    "name": "Kuwait",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "horizontal-stripes",
+      "hoist-shape"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "green",
+      "white",
+      "red",
+      "black"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "ky",
+    "name": "Cayman Islands",
+    "kind": "territory",
+    "territoryOf": "gb",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "solid-field",
+      "canton"
+    ],
+    "stripes": null,
+    "colours": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "union-jack",
+        "count": 1
+      },
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "lion",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "star",
+        "count": 3,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "turtle",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "pineapple",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "inscription",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      }
+    ]
+  },
+  {
+    "code": "kz",
+    "name": "Kazakhstan",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "solid-field",
+      "hoist-band"
+    ],
+    "stripes": null,
+    "colours": [
+      "blue",
+      "yellow"
+    ],
+    "emblems": [
+      {
+        "id": "sun",
+        "count": 1
+      },
+      {
+        "id": "eagle",
+        "count": 1
+      },
+      {
+        "id": "pattern",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "la",
+    "name": "Laos",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "red",
+      "blue",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "disc",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "lb",
+    "name": "Lebanon",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "red",
+      "white",
+      "green"
+    ],
+    "emblems": [
+      {
+        "id": "tree",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "lc",
+    "name": "Saint Lucia",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "solid-field"
+    ],
+    "stripes": null,
+    "colours": [
+      "blue",
+      "white",
+      "black",
+      "yellow"
+    ],
+    "emblems": [
+      {
+        "id": "triangle",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "code": "li",
+    "name": "Liechtenstein",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "3:5",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 2
+    },
+    "colours": [
+      "blue",
+      "red",
+      "yellow"
+    ],
+    "emblems": [
+      {
+        "id": "crown",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "lk",
+    "name": "Sri Lanka",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "border",
+      "panels"
+    ],
+    "stripes": null,
+    "colours": [
+      "yellow",
+      "red",
+      "green",
+      "orange"
+    ],
+    "emblems": [
+      {
+        "id": "lion",
+        "count": 1
+      },
+      {
+        "id": "sword",
+        "count": 1
+      },
+      {
+        "id": "leaf",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "code": "lr",
+    "name": "Liberia",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "10:19",
+    "layout": [
+      "horizontal-stripes",
+      "canton"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 11
+    },
+    "colours": [
+      "red",
+      "white",
+      "blue"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "ls",
+    "name": "Lesotho",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "blue",
+      "white",
+      "green",
+      "black"
+    ],
+    "emblems": [
+      {
+        "id": "hat",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "lt",
+    "name": "Lithuania",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "3:5",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "yellow",
+      "green",
+      "red"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "lu",
+    "name": "Luxembourg",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "3:5",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "red",
+      "white",
+      "blue"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "lv",
+    "name": "Latvia",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "red",
+      "white"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "ly",
+    "name": "Libya",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "red",
+      "black",
+      "green",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "crescent",
+        "count": 1
+      },
+      {
+        "id": "star",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "ma",
+    "name": "Morocco",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "solid-field"
+    ],
+    "stripes": null,
+    "colours": [
+      "red",
+      "green"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "mc",
+    "name": "Monaco",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "4:5",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 2
+    },
+    "colours": [
+      "red",
+      "white"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "md",
+    "name": "Moldova",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "vertical-stripes"
+    ],
+    "stripes": {
+      "direction": "vertical",
+      "count": 3
+    },
+    "colours": [
+      "blue",
+      "yellow",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "eagle",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "cow",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "star",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "crescent",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "cross",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "flower",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      }
+    ]
+  },
+  {
+    "code": "me",
+    "name": "Montenegro",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "solid-field",
+      "border"
+    ],
+    "stripes": null,
+    "colours": [
+      "red",
+      "yellow"
+    ],
+    "emblems": [
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "eagle",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "lion",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "crown",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      }
+    ]
+  },
+  {
+    "code": "mf",
+    "name": "Saint Martin",
+    "kind": "territory",
+    "territoryOf": "fr",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "vertical-stripes"
+    ],
+    "stripes": {
+      "direction": "vertical",
+      "count": 3
+    },
+    "colours": [
+      "blue",
+      "white",
+      "red"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "mg",
+    "name": "Madagascar",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes",
+      "hoist-band"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 2
+    },
+    "colours": [
+      "white",
+      "red",
+      "green"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "mh",
+    "name": "Marshall Islands",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "10:19",
+    "layout": [
+      "diagonal"
+    ],
+    "stripes": {
+      "direction": "diagonal",
+      "count": 4
+    },
+    "colours": [
+      "blue",
+      "orange",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "mk",
+    "name": "North Macedonia",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "rays"
+    ],
+    "stripes": null,
+    "colours": [
+      "red",
+      "yellow"
+    ],
+    "emblems": [
+      {
+        "id": "sun",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "ml",
+    "name": "Mali",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "vertical-stripes"
+    ],
+    "stripes": {
+      "direction": "vertical",
+      "count": 3
+    },
+    "colours": [
+      "green",
+      "yellow",
+      "red"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "mm",
+    "name": "Myanmar",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "yellow",
+      "green",
+      "red",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "mn",
+    "name": "Mongolia",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "vertical-stripes"
+    ],
+    "stripes": {
+      "direction": "vertical",
+      "count": 3
+    },
+    "colours": [
+      "red",
+      "blue",
+      "yellow"
+    ],
+    "emblems": [
+      {
+        "id": "soyombo",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "mo",
+    "name": "Macao",
+    "kind": "territory",
+    "territoryOf": "cn",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "solid-field"
+    ],
+    "stripes": null,
+    "colours": [
+      "green",
+      "white",
+      "yellow"
+    ],
+    "emblems": [
+      {
+        "id": "flower",
+        "count": 1
+      },
+      {
+        "id": "star",
+        "count": 5
+      }
+    ]
+  },
+  {
+    "code": "mp",
+    "name": "Northern Mariana Islands",
+    "kind": "territory",
+    "territoryOf": "us",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "solid-field"
+    ],
+    "stripes": null,
+    "colours": [
+      "blue",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 1
+      },
+      {
+        "id": "wreath",
+        "count": 1
+      },
+      {
+        "id": "monument",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "mq",
+    "name": "Martinique",
+    "kind": "territory",
+    "territoryOf": "fr",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes",
+      "hoist-shape"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 2
+    },
+    "colours": [
+      "green",
+      "black",
+      "red"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "mr",
+    "name": "Mauritania",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "red",
+      "green",
+      "yellow"
+    ],
+    "emblems": [
+      {
+        "id": "crescent",
+        "count": 1
+      },
+      {
+        "id": "star",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "ms",
+    "name": "Montserrat",
+    "kind": "territory",
+    "territoryOf": "gb",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "solid-field",
+      "canton"
+    ],
+    "stripes": null,
+    "colours": [
+      "blue",
+      "white",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "union-jack",
+        "count": 1
+      },
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "person",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "harp",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "cross",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      }
+    ]
+  },
+  {
+    "code": "mt",
+    "name": "Malta",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "vertical-stripes"
+    ],
+    "stripes": {
+      "direction": "vertical",
+      "count": 2
+    },
+    "colours": [
+      "white",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "cross",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "mu",
+    "name": "Mauritius",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 4
+    },
+    "colours": [
+      "red",
+      "blue",
+      "yellow",
+      "green"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "mv",
+    "name": "Maldives",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "solid-field",
+      "border"
+    ],
+    "stripes": null,
+    "colours": [
+      "red",
+      "green",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "crescent",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "mw",
+    "name": "Malawi",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "black",
+      "red",
+      "green"
+    ],
+    "emblems": [
+      {
+        "id": "sun",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "mx",
+    "name": "Mexico",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "4:7",
+    "layout": [
+      "vertical-stripes"
+    ],
+    "stripes": {
+      "direction": "vertical",
+      "count": 3
+    },
+    "colours": [
+      "green",
+      "white",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "eagle",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "snake",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "cactus",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      }
+    ]
+  },
+  {
+    "code": "my",
+    "name": "Malaysia",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "horizontal-stripes",
+      "canton"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 14
+    },
+    "colours": [
+      "red",
+      "white",
+      "blue",
+      "yellow"
+    ],
+    "emblems": [
+      {
+        "id": "crescent",
+        "count": 1
+      },
+      {
+        "id": "star",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "mz",
+    "name": "Mozambique",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes",
+      "hoist-shape"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 5
+    },
+    "colours": [
+      "green",
+      "white",
+      "black",
+      "yellow",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 1
+      },
+      {
+        "id": "book",
+        "count": 1
+      },
+      {
+        "id": "rifle",
+        "count": 1
+      },
+      {
+        "id": "hoe",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "na",
+    "name": "Namibia",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "diagonal"
+    ],
+    "stripes": {
+      "direction": "diagonal",
+      "count": 5
+    },
+    "colours": [
+      "blue",
+      "white",
+      "red",
+      "green",
+      "yellow"
+    ],
+    "emblems": [
+      {
+        "id": "sun",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "nc",
+    "name": "New Caledonia",
+    "kind": "territory",
+    "territoryOf": "fr",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "vertical-stripes"
+    ],
+    "stripes": {
+      "direction": "vertical",
+      "count": 3
+    },
+    "colours": [
+      "blue",
+      "white",
+      "red"
+    ],
+    "emblems": [],
+    "note": "New Caledonia also flies the Kanak flag alongside this one."
+  },
+  {
+    "code": "ne",
+    "name": "Niger",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "6:7",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "orange",
+      "white",
+      "green"
+    ],
+    "emblems": [
+      {
+        "id": "disc",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "nf",
+    "name": "Norfolk Island",
+    "kind": "territory",
+    "territoryOf": "au",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "vertical-stripes"
+    ],
+    "stripes": {
+      "direction": "vertical",
+      "count": 3
+    },
+    "colours": [
+      "green",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "tree",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "ng",
+    "name": "Nigeria",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "vertical-stripes"
+    ],
+    "stripes": {
+      "direction": "vertical",
+      "count": 3
+    },
+    "colours": [
+      "green",
+      "white"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "ni",
+    "name": "Nicaragua",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "3:5",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "blue",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "triangle",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "mountain",
+        "count": 5,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "rainbow",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "hat",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "inscription",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      }
+    ]
+  },
+  {
+    "code": "nl",
+    "name": "Netherlands",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "red",
+      "white",
+      "blue"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "no",
+    "name": "Norway",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "8:11",
+    "layout": [
+      "cross",
+      "nordic-cross"
+    ],
+    "stripes": null,
+    "colours": [
+      "red",
+      "white",
+      "blue"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "np",
+    "name": "Nepal",
+    "kind": "country",
+    "shape": "double-pennant",
+    "proportions": null,
+    "layout": [
+      "solid-field",
+      "border"
+    ],
+    "stripes": null,
+    "colours": [
+      "red",
+      "blue",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "crescent",
+        "count": 1
+      },
+      {
+        "id": "sun",
+        "count": 1
+      }
+    ],
+    "note": "The only national flag that is not a rectangle."
+  },
+  {
+    "code": "nr",
+    "name": "Nauru",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "blue",
+      "yellow",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "nu",
+    "name": "Niue",
+    "kind": "territory",
+    "territoryOf": "nz",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "solid-field",
+      "canton"
+    ],
+    "stripes": null,
+    "colours": [
+      "yellow",
+      "blue",
+      "white",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "union-jack",
+        "count": 1
+      },
+      {
+        "id": "star",
+        "count": 5
+      }
+    ]
+  },
+  {
+    "code": "nz",
+    "name": "New Zealand",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "solid-field",
+      "canton"
+    ],
+    "stripes": null,
+    "colours": [
+      "blue",
+      "white",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "union-jack",
+        "count": 1
+      },
+      {
+        "id": "star",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "code": "om",
+    "name": "Oman",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "horizontal-stripes",
+      "hoist-band"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "white",
+      "red",
+      "green"
+    ],
+    "emblems": [
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "sword",
+        "count": 3,
+        "partOf": "coat-of-arms"
+      }
+    ]
+  },
+  {
+    "code": "pa",
+    "name": "Panama",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "quartered"
+    ],
+    "stripes": null,
+    "colours": [
+      "white",
+      "red",
+      "blue"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "code": "pe",
+    "name": "Peru",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "vertical-stripes"
+    ],
+    "stripes": {
+      "direction": "vertical",
+      "count": 3
+    },
+    "colours": [
+      "red",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "camelid",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "tree",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "wreath",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      }
+    ]
+  },
+  {
+    "code": "pf",
+    "name": "French Polynesia",
+    "kind": "territory",
+    "territoryOf": "fr",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "red",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "ship",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "sun",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      }
+    ]
+  },
+  {
+    "code": "pg",
+    "name": "Papua New Guinea",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "3:4",
+    "layout": [
+      "diagonal"
+    ],
+    "stripes": {
+      "direction": "diagonal",
+      "count": 2
+    },
+    "colours": [
+      "red",
+      "black",
+      "yellow",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "bird",
+        "count": 1
+      },
+      {
+        "id": "star",
+        "count": 5
+      }
+    ]
+  },
+  {
+    "code": "ph",
+    "name": "Philippines",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "horizontal-stripes",
+      "hoist-shape"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 2
+    },
+    "colours": [
+      "blue",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "emblems": [
+      {
+        "id": "sun",
+        "count": 1
+      },
+      {
+        "id": "star",
+        "count": 3
+      }
+    ]
+  },
+  {
+    "code": "pk",
+    "name": "Pakistan",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "solid-field",
+      "hoist-band"
+    ],
+    "stripes": null,
+    "colours": [
+      "green",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "crescent",
+        "count": 1
+      },
+      {
+        "id": "star",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "pl",
+    "name": "Poland",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "5:8",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 2
+    },
+    "colours": [
+      "white",
+      "red"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "pm",
+    "name": "Saint Pierre and Miquelon",
+    "kind": "territory",
+    "territoryOf": "fr",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "vertical-stripes"
+    ],
+    "stripes": {
+      "direction": "vertical",
+      "count": 3
+    },
+    "colours": [
+      "blue",
+      "white",
+      "red"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "pn",
+    "name": "Pitcairn Islands",
+    "kind": "territory",
+    "territoryOf": "gb",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "solid-field",
+      "canton"
+    ],
+    "stripes": null,
+    "colours": [
+      "blue",
+      "white",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "union-jack",
+        "count": 1
+      },
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "anchor",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "book",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      }
+    ]
+  },
+  {
+    "code": "pr",
+    "name": "Puerto Rico",
+    "kind": "territory",
+    "territoryOf": "us",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes",
+      "hoist-shape"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 5
+    },
+    "colours": [
+      "red",
+      "white",
+      "blue"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "ps",
+    "name": "Palestine",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "horizontal-stripes",
+      "hoist-shape"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "black",
+      "white",
+      "green",
+      "red"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "pt",
+    "name": "Portugal",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "vertical-stripes"
+    ],
+    "stripes": {
+      "direction": "vertical",
+      "count": 2
+    },
+    "colours": [
+      "green",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "armillary-sphere",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "building",
+        "count": 7,
+        "partOf": "coat-of-arms"
+      }
+    ]
+  },
+  {
+    "code": "pw",
+    "name": "Palau",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "5:8",
+    "layout": [
+      "solid-field"
+    ],
+    "stripes": null,
+    "colours": [
+      "blue",
+      "yellow"
+    ],
+    "emblems": [
+      {
+        "id": "disc",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "py",
+    "name": "Paraguay",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "11:20",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "red",
+      "white",
+      "blue"
+    ],
+    "emblems": [
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "star",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "wreath",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "inscription",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      }
+    ],
+    "note": "The only national flag with a different emblem on each side. This is the front."
+  },
+  {
+    "code": "qa",
+    "name": "Qatar",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "11:28",
+    "layout": [
+      "vertical-stripes",
+      "serrated"
+    ],
+    "stripes": {
+      "direction": "vertical",
+      "count": 2
+    },
+    "colours": [
+      "white",
+      "red"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "re",
+    "name": "Réunion",
+    "kind": "territory",
+    "territoryOf": "fr",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "vertical-stripes"
+    ],
+    "stripes": {
+      "direction": "vertical",
+      "count": 3
+    },
+    "colours": [
+      "blue",
+      "white",
+      "red"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "ro",
+    "name": "Romania",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "vertical-stripes"
+    ],
+    "stripes": {
+      "direction": "vertical",
+      "count": 3
+    },
+    "colours": [
+      "blue",
+      "yellow",
+      "red"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "rs",
+    "name": "Serbia",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "red",
+      "blue",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "eagle",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "crown",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "cross",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      }
+    ]
+  },
+  {
+    "code": "ru",
+    "name": "Russia",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "white",
+      "blue",
+      "red"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "rw",
+    "name": "Rwanda",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "blue",
+      "yellow",
+      "green"
+    ],
+    "emblems": [
+      {
+        "id": "sun",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "sa",
+    "name": "Saudi Arabia",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "solid-field"
+    ],
+    "stripes": null,
+    "colours": [
+      "green",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "inscription",
+        "count": 1
+      },
+      {
+        "id": "sword",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "sb",
+    "name": "Solomon Islands",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "diagonal"
+    ],
+    "stripes": {
+      "direction": "diagonal",
+      "count": 3
+    },
+    "colours": [
+      "blue",
+      "yellow",
+      "green",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 5
+      }
+    ]
+  },
+  {
+    "code": "sc",
+    "name": "Seychelles",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "diagonal"
+    ],
+    "stripes": {
+      "direction": "diagonal",
+      "count": 5
+    },
+    "colours": [
+      "blue",
+      "yellow",
+      "red",
+      "white",
+      "green"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "sd",
+    "name": "Sudan",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "horizontal-stripes",
+      "hoist-shape"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "red",
+      "white",
+      "black",
+      "green"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "se",
+    "name": "Sweden",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "5:8",
+    "layout": [
+      "cross",
+      "nordic-cross"
+    ],
+    "stripes": null,
+    "colours": [
+      "blue",
+      "yellow"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "sg",
+    "name": "Singapore",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 2
+    },
+    "colours": [
+      "red",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "crescent",
+        "count": 1
+      },
+      {
+        "id": "star",
+        "count": 5
+      }
+    ]
+  },
+  {
+    "code": "sh",
+    "name": "Saint Helena, Ascension and Tristan da Cunha",
+    "kind": "territory",
+    "territoryOf": "gb",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "cross",
+      "saltire"
+    ],
+    "stripes": null,
+    "colours": [
+      "blue",
+      "white",
+      "red"
+    ],
+    "emblems": [],
+    "note": "Shows the flag of the United Kingdom. Saint Helena, Ascension and Tristan da Cunha each have their own flag."
+  },
+  {
+    "code": "si",
+    "name": "Slovenia",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "white",
+      "blue",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "mountain",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "star",
+        "count": 3,
+        "partOf": "coat-of-arms"
+      }
+    ]
+  },
+  {
+    "code": "sj",
+    "name": "Svalbard and Jan Mayen",
+    "kind": "territory",
+    "territoryOf": "no",
+    "shape": "rectangle",
+    "proportions": "8:11",
+    "layout": [
+      "cross",
+      "nordic-cross"
+    ],
+    "stripes": null,
+    "colours": [
+      "red",
+      "white",
+      "blue"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "sk",
+    "name": "Slovakia",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "white",
+      "blue",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "cross",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "mountain",
+        "count": 3,
+        "partOf": "coat-of-arms"
+      }
+    ]
+  },
+  {
+    "code": "sl",
+    "name": "Sierra Leone",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "green",
+      "white",
+      "blue"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "sm",
+    "name": "San Marino",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "3:4",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 2
+    },
+    "colours": [
+      "white",
+      "blue"
+    ],
+    "emblems": [
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "building",
+        "count": 3,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "crown",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "wreath",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "inscription",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      }
+    ]
+  },
+  {
+    "code": "sn",
+    "name": "Senegal",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "vertical-stripes"
+    ],
+    "stripes": {
+      "direction": "vertical",
+      "count": 3
+    },
+    "colours": [
+      "green",
+      "yellow",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "so",
+    "name": "Somalia",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "solid-field"
+    ],
+    "stripes": null,
+    "colours": [
+      "blue",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "sr",
+    "name": "Suriname",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 5
+    },
+    "colours": [
+      "green",
+      "white",
+      "red",
+      "yellow"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "ss",
+    "name": "South Sudan",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "horizontal-stripes",
+      "hoist-shape"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 5
+    },
+    "colours": [
+      "black",
+      "white",
+      "red",
+      "green",
+      "blue",
+      "yellow"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "st",
+    "name": "São Tomé and Príncipe",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "horizontal-stripes",
+      "hoist-shape"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "green",
+      "yellow",
+      "red",
+      "black"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "code": "sv",
+    "name": "El Salvador",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "189:335",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "blue",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "triangle",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "flag",
+        "count": 5,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "mountain",
+        "count": 5,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "rainbow",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "hat",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "wreath",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "inscription",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      }
+    ]
+  },
+  {
+    "code": "sx",
+    "name": "Sint Maarten",
+    "kind": "territory",
+    "territoryOf": "nl",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes",
+      "hoist-shape"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 2
+    },
+    "colours": [
+      "red",
+      "blue",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "building",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "bird",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "sun",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "flower",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "inscription",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      }
+    ]
+  },
+  {
+    "code": "sy",
+    "name": "Syria",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "green",
+      "white",
+      "black",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 3
+      }
+    ]
+  },
+  {
+    "code": "sz",
+    "name": "Eswatini",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 5
+    },
+    "colours": [
+      "blue",
+      "yellow",
+      "red",
+      "black",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "shield",
+        "count": 1
+      },
+      {
+        "id": "spear",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "code": "tc",
+    "name": "Turks and Caicos Islands",
+    "kind": "territory",
+    "territoryOf": "gb",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "solid-field",
+      "canton"
+    ],
+    "stripes": null,
+    "colours": [
+      "blue",
+      "white",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "union-jack",
+        "count": 1
+      },
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "shell",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "lobster",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "cactus",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      }
+    ]
+  },
+  {
+    "code": "td",
+    "name": "Chad",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "vertical-stripes"
+    ],
+    "stripes": {
+      "direction": "vertical",
+      "count": 3
+    },
+    "colours": [
+      "blue",
+      "yellow",
+      "red"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "tf",
+    "name": "French Southern Territories",
+    "kind": "territory",
+    "territoryOf": "fr",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "solid-field",
+      "canton"
+    ],
+    "stripes": null,
+    "colours": [
+      "blue",
+      "white",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "french-tricolour",
+        "count": 1
+      },
+      {
+        "id": "star",
+        "count": 5
+      },
+      {
+        "id": "inscription",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "tg",
+    "name": "Togo",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "21:34",
+    "layout": [
+      "horizontal-stripes",
+      "canton"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 5
+    },
+    "colours": [
+      "green",
+      "yellow",
+      "red",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "th",
+    "name": "Thailand",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 5
+    },
+    "colours": [
+      "red",
+      "white",
+      "blue"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "tj",
+    "name": "Tajikistan",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "red",
+      "white",
+      "green",
+      "yellow"
+    ],
+    "emblems": [
+      {
+        "id": "crown",
+        "count": 1
+      },
+      {
+        "id": "star",
+        "count": 7
+      }
+    ]
+  },
+  {
+    "code": "tk",
+    "name": "Tokelau",
+    "kind": "territory",
+    "territoryOf": "nz",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "solid-field"
+    ],
+    "stripes": null,
+    "colours": [
+      "blue",
+      "yellow",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "ship",
+        "count": 1
+      },
+      {
+        "id": "star",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "code": "tl",
+    "name": "Timor-Leste",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "solid-field",
+      "hoist-shape"
+    ],
+    "stripes": null,
+    "colours": [
+      "red",
+      "yellow",
+      "black",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "tm",
+    "name": "Turkmenistan",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "solid-field",
+      "hoist-band"
+    ],
+    "stripes": null,
+    "colours": [
+      "green",
+      "red",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "pattern",
+        "count": 1
+      },
+      {
+        "id": "crescent",
+        "count": 1
+      },
+      {
+        "id": "star",
+        "count": 5
+      }
+    ]
+  },
+  {
+    "code": "tn",
+    "name": "Tunisia",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "solid-field"
+    ],
+    "stripes": null,
+    "colours": [
+      "red",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "disc",
+        "count": 1
+      },
+      {
+        "id": "crescent",
+        "count": 1
+      },
+      {
+        "id": "star",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "to",
+    "name": "Tonga",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "solid-field",
+      "canton"
+    ],
+    "stripes": null,
+    "colours": [
+      "red",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "cross",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "tr",
+    "name": "Türkiye",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "solid-field"
+    ],
+    "stripes": null,
+    "colours": [
+      "red",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "crescent",
+        "count": 1
+      },
+      {
+        "id": "star",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "tt",
+    "name": "Trinidad and Tobago",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "3:5",
+    "layout": [
+      "diagonal"
+    ],
+    "stripes": {
+      "direction": "diagonal",
+      "count": 5
+    },
+    "colours": [
+      "red",
+      "white",
+      "black"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "tv",
+    "name": "Tuvalu",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "solid-field",
+      "canton"
+    ],
+    "stripes": null,
+    "colours": [
+      "blue",
+      "yellow",
+      "white",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "union-jack",
+        "count": 1
+      },
+      {
+        "id": "star",
+        "count": 9
+      }
+    ]
+  },
+  {
+    "code": "tw",
+    "name": "Taiwan",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "solid-field",
+      "canton"
+    ],
+    "stripes": null,
+    "colours": [
+      "red",
+      "blue",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "sun",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "tz",
+    "name": "Tanzania",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "diagonal"
+    ],
+    "stripes": {
+      "direction": "diagonal",
+      "count": 5
+    },
+    "colours": [
+      "green",
+      "yellow",
+      "black",
+      "blue"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "ua",
+    "name": "Ukraine",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 2
+    },
+    "colours": [
+      "blue",
+      "yellow"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "ug",
+    "name": "Uganda",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 6
+    },
+    "colours": [
+      "black",
+      "yellow",
+      "red",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "disc",
+        "count": 1
+      },
+      {
+        "id": "bird",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "um",
+    "name": "U.S. Minor Outlying Islands",
+    "kind": "territory",
+    "territoryOf": "us",
+    "shape": "rectangle",
+    "proportions": "10:19",
+    "layout": [
+      "horizontal-stripes",
+      "canton"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 13
+    },
+    "colours": [
+      "red",
+      "white",
+      "blue"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 50
+      }
+    ]
+  },
+  {
+    "code": "us",
+    "name": "United States",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "10:19",
+    "layout": [
+      "horizontal-stripes",
+      "canton"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 13
+    },
+    "colours": [
+      "red",
+      "white",
+      "blue"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 50
+      }
+    ]
+  },
+  {
+    "code": "uy",
+    "name": "Uruguay",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes",
+      "canton"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 9
+    },
+    "colours": [
+      "white",
+      "blue",
+      "yellow"
+    ],
+    "emblems": [
+      {
+        "id": "sun",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "uz",
+    "name": "Uzbekistan",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 5
+    },
+    "colours": [
+      "blue",
+      "red",
+      "white",
+      "green"
+    ],
+    "emblems": [
+      {
+        "id": "crescent",
+        "count": 1
+      },
+      {
+        "id": "star",
+        "count": 12
+      }
+    ]
+  },
+  {
+    "code": "va",
+    "name": "Vatican City",
+    "kind": "country",
+    "shape": "square",
+    "proportions": "1:1",
+    "layout": [
+      "vertical-stripes"
+    ],
+    "stripes": {
+      "direction": "vertical",
+      "count": 2
+    },
+    "colours": [
+      "yellow",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "key",
+        "count": 2,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "crown",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      }
+    ]
+  },
+  {
+    "code": "vc",
+    "name": "Saint Vincent and the Grenadines",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "vertical-stripes"
+    ],
+    "stripes": {
+      "direction": "vertical",
+      "count": 3
+    },
+    "colours": [
+      "blue",
+      "yellow",
+      "green"
+    ],
+    "emblems": [
+      {
+        "id": "diamond",
+        "count": 3
+      }
+    ]
+  },
+  {
+    "code": "ve",
+    "name": "Venezuela",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "yellow",
+      "blue",
+      "red",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "code": "vg",
+    "name": "British Virgin Islands",
+    "kind": "territory",
+    "territoryOf": "gb",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "solid-field",
+      "canton"
+    ],
+    "stripes": null,
+    "colours": [
+      "blue",
+      "white",
+      "red"
+    ],
+    "emblems": [
+      {
+        "id": "union-jack",
+        "count": 1
+      },
+      {
+        "id": "coat-of-arms",
+        "count": 1
+      },
+      {
+        "id": "person",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "lamp",
+        "count": 12,
+        "partOf": "coat-of-arms"
+      },
+      {
+        "id": "inscription",
+        "count": 1,
+        "partOf": "coat-of-arms"
+      }
+    ]
+  },
+  {
+    "code": "vi",
+    "name": "U.S. Virgin Islands",
+    "kind": "territory",
+    "territoryOf": "us",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "solid-field"
+    ],
+    "stripes": null,
+    "colours": [
+      "white",
+      "yellow",
+      "blue"
+    ],
+    "emblems": [
+      {
+        "id": "eagle",
+        "count": 1
+      },
+      {
+        "id": "shield",
+        "count": 1
+      },
+      {
+        "id": "wreath",
+        "count": 1
+      },
+      {
+        "id": "arrow",
+        "count": 3
+      },
+      {
+        "id": "inscription",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "vn",
+    "name": "Vietnam",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "solid-field"
+    ],
+    "stripes": null,
+    "colours": [
+      "red",
+      "yellow"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "vu",
+    "name": "Vanuatu",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "3:5",
+    "layout": [
+      "pall",
+      "hoist-shape"
+    ],
+    "stripes": null,
+    "colours": [
+      "red",
+      "green",
+      "black",
+      "yellow"
+    ],
+    "emblems": [
+      {
+        "id": "tusk",
+        "count": 1
+      },
+      {
+        "id": "leaf",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "code": "wf",
+    "name": "Wallis and Futuna",
+    "kind": "territory",
+    "territoryOf": "fr",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "solid-field",
+      "canton"
+    ],
+    "stripes": null,
+    "colours": [
+      "red",
+      "white",
+      "blue"
+    ],
+    "emblems": [
+      {
+        "id": "french-tricolour",
+        "count": 1
+      },
+      {
+        "id": "triangle",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "code": "ws",
+    "name": "Samoa",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "solid-field",
+      "canton"
+    ],
+    "stripes": null,
+    "colours": [
+      "red",
+      "blue",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 5
+      }
+    ]
+  },
+  {
+    "code": "xk",
+    "name": "Kosovo",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "5:7",
+    "layout": [
+      "solid-field"
+    ],
+    "stripes": null,
+    "colours": [
+      "blue",
+      "yellow",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "map",
+        "count": 1
+      },
+      {
+        "id": "star",
+        "count": 6
+      }
+    ]
+  },
+  {
+    "code": "ye",
+    "name": "Yemen",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "horizontal-stripes"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 3
+    },
+    "colours": [
+      "red",
+      "white",
+      "black"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "yt",
+    "name": "Mayotte",
+    "kind": "territory",
+    "territoryOf": "fr",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "vertical-stripes"
+    ],
+    "stripes": {
+      "direction": "vertical",
+      "count": 3
+    },
+    "colours": [
+      "blue",
+      "white",
+      "red"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "za",
+    "name": "South Africa",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "pall",
+      "hoist-shape"
+    ],
+    "stripes": null,
+    "colours": [
+      "red",
+      "green",
+      "blue",
+      "yellow",
+      "black",
+      "white"
+    ],
+    "emblems": []
+  },
+  {
+    "code": "zm",
+    "name": "Zambia",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "2:3",
+    "layout": [
+      "solid-field",
+      "panels"
+    ],
+    "stripes": null,
+    "colours": [
+      "green",
+      "red",
+      "black",
+      "orange"
+    ],
+    "emblems": [
+      {
+        "id": "eagle",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "code": "zw",
+    "name": "Zimbabwe",
+    "kind": "country",
+    "shape": "rectangle",
+    "proportions": "1:2",
+    "layout": [
+      "horizontal-stripes",
+      "hoist-shape"
+    ],
+    "stripes": {
+      "direction": "horizontal",
+      "count": 7
+    },
+    "colours": [
+      "green",
+      "yellow",
+      "red",
+      "black",
+      "white"
+    ],
+    "emblems": [
+      {
+        "id": "star",
+        "count": 1
+      },
+      {
+        "id": "bird",
+        "count": 1
+      }
+    ]
+  }
+]

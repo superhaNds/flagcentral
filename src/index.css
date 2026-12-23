@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Instrument Sans Variable", system-ui, sans-serif;
+  --font-display: "Bricolage Grotesque Variable", system-ui, sans-serif;
+  --color-ink: #14213d;
+  --color-muted: #4a5a75;
+  --color-sky: #cfe6f5;
+  --color-haze: #edf5fa;
+  --color-line: #b9d2e2;
+  --color-signal: #ffd23f;
+}
+
+@layer base {
+  body {
+    @apply bg-haze font-sans text-ink antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-display text-balance;
+  }
+  button,
+  summary {
+    @apply cursor-pointer;
+  }
+  button:disabled {
+    @apply cursor-not-allowed;
+  }
+  :focus-visible {
+    @apply outline-3 outline-offset-2 outline-ink;
+  }
+}
+
+/* The large flag is cut into vertical strips that bob one after another. */
+@keyframes wave {
+  from {
+    transform: translateY(-1.6%);
+  }
+  to {
+    transform: translateY(1.6%);
+  }
+}
+.wave-strip {
+  animation: wave 1.3s ease-in-out infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  .wave-strip {
+    animation: none;
+  }
+}

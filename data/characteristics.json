@@ -1,0 +1,445 @@
+{
+  "layouts": {
+    "solid-field": {
+      "name": "Plain background",
+      "description": "One background colour."
+    },
+    "horizontal-stripes": {
+      "name": "Horizontal stripes",
+      "description": "Bands running left to right across the field."
+    },
+    "vertical-stripes": {
+      "name": "Vertical stripes",
+      "description": "Bands running top to bottom across the field."
+    },
+    "diagonal": {
+      "name": "Diagonal",
+      "description": "Divided by one or more slanted lines, including rays from a corner."
+    },
+    "canton": {
+      "name": "Corner panel",
+      "description": "A separate panel in the top corner next to the pole. Flag experts call it a canton."
+    },
+    "hoist-shape": {
+      "name": "Side triangle",
+      "description": "A triangle or similar shape pointing in from the pole side."
+    },
+    "cross": {
+      "name": "Cross",
+      "description": "An upright cross that reaches the edges."
+    },
+    "saltire": {
+      "name": "Diagonal cross",
+      "description": "A big X that reaches the corners, also called a saltire."
+    },
+    "pall": {
+      "name": "Sideways Y",
+      "description": "A Y lying on its side, also called a pall."
+    },
+    "rhombus": {
+      "name": "Large diamond",
+      "description": "One big diamond in the middle."
+    },
+    "border": {
+      "name": "Border",
+      "description": "A contrasting frame around the flag or its panels."
+    },
+    "panels": {
+      "name": "Panels",
+      "description": "Separate blocks that are not stripes or a canton."
+    },
+    "hoist-band": {
+      "name": "Side band",
+      "description": "An upright band on the pole side of an otherwise different flag."
+    },
+    "nordic-cross": {
+      "name": "Nordic cross",
+      "description": "A cross shifted towards the pole, as on the flags of the Nordic countries."
+    },
+    "quartered": {
+      "name": "Quartered",
+      "description": "Divided into four rectangles."
+    },
+    "triangle": {
+      "name": "Large triangle",
+      "description": "A big triangle that does not point in from the pole."
+    },
+    "rays": {
+      "name": "Rays",
+      "description": "Beams spreading from the centre to the edges."
+    },
+    "serrated": {
+      "name": "Zigzag edge",
+      "description": "A zigzag line where two colours meet."
+    },
+    "wavy-lines": {
+      "name": "Wavy lines",
+      "description": "Wavy bands, usually showing the sea."
+    }
+  },
+  "colours": {
+    "red": {
+      "name": "Red"
+    },
+    "orange": {
+      "name": "Orange"
+    },
+    "yellow": {
+      "name": "Yellow or gold"
+    },
+    "green": {
+      "name": "Green"
+    },
+    "blue": {
+      "name": "Blue"
+    },
+    "white": {
+      "name": "White"
+    },
+    "black": {
+      "name": "Black"
+    }
+  },
+  "emblems": {
+    "bird": {
+      "name": "Bird",
+      "group": "animal",
+      "description": "Any bird other than an eagle or penguin."
+    },
+    "camelid": {
+      "name": "Llama or vicuña",
+      "group": "animal",
+      "description": "A South American camelid."
+    },
+    "cow": {
+      "name": "Cow or bull",
+      "group": "animal",
+      "description": "Cattle, including an aurochs head."
+    },
+    "deer": {
+      "name": "Deer",
+      "group": "animal",
+      "description": "A deer or reindeer."
+    },
+    "dolphin": {
+      "name": "Dolphin",
+      "group": "animal",
+      "description": "A dolphin."
+    },
+    "dragon": {
+      "name": "Dragon",
+      "group": "animal",
+      "description": "A dragon in any tradition."
+    },
+    "eagle": {
+      "name": "Eagle",
+      "group": "animal",
+      "description": "An eagle in any pose."
+    },
+    "goat": {
+      "name": "Goat",
+      "group": "animal",
+      "description": "A goat."
+    },
+    "lion": {
+      "name": "Lion",
+      "group": "animal",
+      "description": "A lion in any pose."
+    },
+    "lobster": {
+      "name": "Lobster",
+      "group": "animal",
+      "description": "A lobster."
+    },
+    "penguin": {
+      "name": "Penguin",
+      "group": "animal",
+      "description": "A penguin."
+    },
+    "seal": {
+      "name": "Seal",
+      "group": "animal",
+      "description": "A seal."
+    },
+    "sheep": {
+      "name": "Sheep",
+      "group": "animal",
+      "description": "A sheep or ram."
+    },
+    "shell": {
+      "name": "Shell",
+      "group": "animal",
+      "description": "A seashell."
+    },
+    "snake": {
+      "name": "Snake",
+      "group": "animal",
+      "description": "A snake or serpent."
+    },
+    "turtle": {
+      "name": "Turtle",
+      "group": "animal",
+      "description": "A turtle."
+    },
+    "tusk": {
+      "name": "Tusk",
+      "group": "animal",
+      "description": "A curled boar tusk."
+    },
+    "coat-of-arms": {
+      "name": "Coat of arms",
+      "group": "heraldry",
+      "description": "A coat of arms, national seal or official state emblem."
+    },
+    "french-tricolour": {
+      "name": "French tricolour",
+      "group": "heraldry",
+      "description": "The flag of France used inside another flag."
+    },
+    "union-jack": {
+      "name": "Union Jack",
+      "group": "heraldry",
+      "description": "The flag of the United Kingdom used inside another flag."
+    },
+    "map": {
+      "name": "Map",
+      "group": "nature",
+      "description": "The outline of a place."
+    },
+    "mountain": {
+      "name": "Mountain",
+      "group": "nature",
+      "description": "A mountain, hill or volcano."
+    },
+    "rainbow": {
+      "name": "Rainbow",
+      "group": "nature",
+      "description": "A rainbow."
+    },
+    "anchor": {
+      "name": "Anchor",
+      "group": "object",
+      "description": "An anchor."
+    },
+    "armillary-sphere": {
+      "name": "Armillary sphere",
+      "group": "object",
+      "description": "A navigation instrument made of rings."
+    },
+    "arrow": {
+      "name": "Arrow",
+      "group": "object",
+      "description": "An arrow."
+    },
+    "book": {
+      "name": "Book",
+      "group": "object",
+      "description": "A book."
+    },
+    "building": {
+      "name": "Building",
+      "group": "object",
+      "description": "A castle, tower, temple, mosque or other building."
+    },
+    "crown": {
+      "name": "Crown",
+      "group": "object",
+      "description": "A crown or tiara."
+    },
+    "flag": {
+      "name": "Flag",
+      "group": "object",
+      "description": "A flag shown inside an emblem."
+    },
+    "gear": {
+      "name": "Gear",
+      "group": "object",
+      "description": "A cogwheel or part of one."
+    },
+    "harp": {
+      "name": "Harp",
+      "group": "object",
+      "description": "A harp."
+    },
+    "hat": {
+      "name": "Hat or cap",
+      "group": "object",
+      "description": "A hat, including the red liberty cap."
+    },
+    "hoe": {
+      "name": "Hoe",
+      "group": "object",
+      "description": "A farming hoe."
+    },
+    "key": {
+      "name": "Key",
+      "group": "object",
+      "description": "A key."
+    },
+    "lamp": {
+      "name": "Lamp",
+      "group": "object",
+      "description": "An oil lamp."
+    },
+    "monument": {
+      "name": "Monument",
+      "group": "object",
+      "description": "A pillar or carved stone."
+    },
+    "rifle": {
+      "name": "Rifle",
+      "group": "object",
+      "description": "A rifle."
+    },
+    "shield": {
+      "name": "Shield",
+      "group": "object",
+      "description": "A shield shown on its own."
+    },
+    "ship": {
+      "name": "Ship or canoe",
+      "group": "object",
+      "description": "Any boat."
+    },
+    "spear": {
+      "name": "Spear",
+      "group": "object",
+      "description": "A spear."
+    },
+    "sword": {
+      "name": "Sword",
+      "group": "object",
+      "description": "A sword or sabre."
+    },
+    "trident": {
+      "name": "Trident",
+      "group": "object",
+      "description": "A three-pronged spear."
+    },
+    "wheel": {
+      "name": "Wheel",
+      "group": "object",
+      "description": "A spoked wheel."
+    },
+    "hand": {
+      "name": "Hand",
+      "group": "people",
+      "description": "A human hand."
+    },
+    "person": {
+      "name": "Person",
+      "group": "people",
+      "description": "A human figure."
+    },
+    "triskelion": {
+      "name": "Three legs",
+      "group": "people",
+      "description": "Three legs joined at the centre."
+    },
+    "cactus": {
+      "name": "Cactus",
+      "group": "plant",
+      "description": "A cactus."
+    },
+    "flower": {
+      "name": "Flower",
+      "group": "plant",
+      "description": "A flower or blossom."
+    },
+    "fruit": {
+      "name": "Fruit",
+      "group": "plant",
+      "description": "A fruit, nut or seed pod."
+    },
+    "leaf": {
+      "name": "Leaf",
+      "group": "plant",
+      "description": "A single leaf used as a symbol."
+    },
+    "palm-tree": {
+      "name": "Palm tree",
+      "group": "plant",
+      "description": "A palm tree."
+    },
+    "pineapple": {
+      "name": "Pineapple",
+      "group": "plant",
+      "description": "A pineapple."
+    },
+    "tree": {
+      "name": "Tree",
+      "group": "plant",
+      "description": "Any tree other than a palm."
+    },
+    "wreath": {
+      "name": "Wreath or branches",
+      "group": "plant",
+      "description": "Leaves or branches framing something, or shown as a pair."
+    },
+    "cross": {
+      "name": "Cross",
+      "group": "shape",
+      "description": "A cross that does not reach the edges of the flag."
+    },
+    "diamond": {
+      "name": "Diamond",
+      "group": "shape",
+      "description": "A small diamond shape."
+    },
+    "disc": {
+      "name": "Circle",
+      "group": "shape",
+      "description": "A plain circle."
+    },
+    "pattern": {
+      "name": "Traditional pattern",
+      "group": "shape",
+      "description": "A woven or carpet ornament."
+    },
+    "soyombo": {
+      "name": "Soyombo",
+      "group": "shape",
+      "description": "The national symbol of Mongolia, combining fire, sun, moon and yin and yang."
+    },
+    "triangle": {
+      "name": "Triangle",
+      "group": "shape",
+      "description": "A triangle used as a symbol."
+    },
+    "trigram": {
+      "name": "Trigram",
+      "group": "shape",
+      "description": "Three stacked bars, some broken."
+    },
+    "yin-yang": {
+      "name": "Yin and yang",
+      "group": "shape",
+      "description": "A circle split into two flowing halves."
+    },
+    "celestial-globe": {
+      "name": "Celestial globe",
+      "group": "sky",
+      "description": "A sphere showing the night sky."
+    },
+    "crescent": {
+      "name": "Crescent moon",
+      "group": "sky",
+      "description": "A crescent, with or without a star."
+    },
+    "star": {
+      "name": "Star",
+      "group": "sky",
+      "description": "Any star shape, counted individually."
+    },
+    "sun": {
+      "name": "Sun",
+      "group": "sky",
+      "description": "A sun with rays or a face."
+    },
+    "inscription": {
+      "name": "Inscription",
+      "group": "text",
+      "description": "Readable words in any script."
+    }
+  }
+}
